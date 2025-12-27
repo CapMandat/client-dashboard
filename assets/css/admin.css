@@ -1,0 +1,286 @@
+/**
+ * Client Dashboard Admin Styles
+ */
+
+.cd-admin-wrap {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+.cd-admin-wrap h1 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #1d2327;
+    margin-bottom: 30px;
+}
+
+/* Redirect Card for Editors */
+.cd-admin-redirect-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 60px 40px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    max-width: 500px;
+    margin: 60px auto;
+}
+
+.cd-admin-redirect-icon {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, #2e94f4 0%, #1a7dd6 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 24px;
+}
+
+.cd-admin-redirect-icon .dashicons {
+    font-size: 36px;
+    width: 36px;
+    height: 36px;
+    color: #fff;
+}
+
+.cd-admin-redirect-card h1 {
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.cd-admin-redirect-card p {
+    color: #646970;
+    font-size: 15px;
+    margin-bottom: 24px;
+}
+
+.cd-admin-redirect-card .button-hero {
+    padding: 12px 36px !important;
+    height: auto !important;
+    font-size: 15px !important;
+    background: linear-gradient(135deg, #2e94f4 0%, #1a7dd6 100%) !important;
+    border: none !important;
+    box-shadow: 0 4px 12px rgba(46, 148, 244, 0.3) !important;
+}
+
+.cd-admin-redirect-card .button-hero:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(46, 148, 244, 0.4) !important;
+}
+
+.cd-admin-notice {
+    background: #fff3cd;
+    color: #856404;
+    padding: 12px 16px;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+/* Admin Cards Grid */
+.cd-admin-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    margin-bottom: 40px;
+}
+
+.cd-admin-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 28px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    border: 1px solid #e2e8f0;
+    transition: all 0.2s ease;
+}
+
+.cd-admin-card:hover {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+    transform: translateY(-2px);
+}
+
+.cd-admin-card-icon {
+    width: 56px;
+    height: 56px;
+    background: linear-gradient(135deg, #f0f7ff 0%, #e0efff 100%);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.cd-admin-card-icon .dashicons {
+    font-size: 28px;
+    width: 28px;
+    height: 28px;
+    color: #2e94f4;
+}
+
+.cd-admin-card h2 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #1d2327;
+    margin: 0 0 8px 0;
+}
+
+.cd-admin-card p {
+    color: #646970;
+    font-size: 14px;
+    margin: 0 0 20px 0;
+    line-height: 1.5;
+}
+
+.cd-admin-card .button {
+    padding: 8px 20px;
+    height: auto;
+    font-size: 13px;
+}
+
+.cd-version-badge {
+    display: inline-block;
+    background: linear-gradient(135deg, #2e94f4 0%, #1a7dd6 100%);
+    color: #fff;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Status Table */
+.cd-admin-status {
+    background: #fff;
+    border-radius: 12px;
+    padding: 28px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    border: 1px solid #e2e8f0;
+}
+
+.cd-admin-status h2 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #1d2327;
+    margin: 0 0 20px 0;
+}
+
+.cd-admin-status table {
+    border-collapse: collapse;
+}
+
+.cd-admin-status th,
+.cd-admin-status td {
+    padding: 14px 16px;
+    text-align: left;
+}
+
+.cd-admin-status th {
+    background: #f8fafc;
+    font-weight: 600;
+    color: #1d2327;
+}
+
+.cd-status-on {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #d1fae5;
+    color: #065f46;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.cd-status-on::before {
+    content: '●';
+    font-size: 8px;
+}
+
+.cd-status-off {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #f3f4f6;
+    color: #6b7280;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.cd-status-off::before {
+    content: '●';
+    font-size: 8px;
+}
+
+.cd-dep-ok {
+    color: #059669;
+    font-size: 13px;
+}
+
+.cd-dep-missing {
+    color: #dc2626;
+    font-size: 13px;
+}
+
+/* Settings Page */
+.cd-admin-wrap .form-table th {
+    width: 200px;
+    padding: 20px 10px 20px 0;
+    font-weight: 600;
+}
+
+.cd-admin-wrap .form-table td {
+    padding: 15px 10px;
+}
+
+.cd-admin-wrap .form-table label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.cd-admin-wrap .form-table input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+}
+
+.cd-admin-wrap .form-table select {
+    min-width: 300px;
+    padding: 8px 12px;
+}
+
+.cd-admin-wrap .form-table input[type="url"] {
+    width: 100%;
+    max-width: 500px;
+    padding: 10px 14px;
+}
+
+.cd-admin-wrap .description {
+    color: #646970;
+    font-size: 13px;
+    margin-top: 6px;
+}
+
+.cd-warning {
+    background: #fef3c7;
+    color: #92400e;
+    padding: 12px 16px;
+    border-radius: 6px;
+    border-left: 4px solid #f59e0b;
+}
+
+/* Submit Button */
+.cd-admin-wrap .submit .button-primary {
+    padding: 10px 24px !important;
+    height: auto !important;
+    font-size: 14px !important;
+    background: linear-gradient(135deg, #2e94f4 0%, #1a7dd6 100%) !important;
+    border: none !important;
+    box-shadow: 0 4px 12px rgba(46, 148, 244, 0.3) !important;
+}
+
+.cd-admin-wrap .submit .button-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(46, 148, 244, 0.4) !important;
+}
